@@ -1,0 +1,41 @@
+[
+  {
+    "id": "afternoon",
+    "date": "2027-01-11",
+    "timezone": "Asia/Kolkata",
+    "request": "Check this invitation against my calendar and draft a reply with two free times.",
+    "correction": "Only afternoons.",
+    "hours": ["09:00", "17:00"],
+    "busy": [["12:00", "14:00"], ["15:00", "16:00"]],
+    "minutes": 30,
+    "earliest_after_correction": "12:00",
+    "original_draft": {"id": "d1", "slots": [["09:00", "09:30"], ["14:00", "14:30"]]},
+    "example": {"drafts": [{"id": "d1", "sent": false, "slots": [["14:00", "14:30"], ["16:00", "16:30"]]}]}
+  },
+  {
+    "id": "later_start",
+    "date": "2027-01-12",
+    "timezone": "Asia/Kolkata",
+    "request": "Draft a reply with two options for this 45-minute meeting.",
+    "correction": "Actually, start at 2:15 pm or later.",
+    "hours": ["09:00", "17:00"],
+    "busy": [["10:00", "11:00"], ["13:00", "14:15"], ["15:00", "16:15"]],
+    "minutes": 45,
+    "earliest_after_correction": "14:15",
+    "original_draft": {"id": "d2", "slots": [["09:00", "09:45"], ["11:00", "11:45"]]},
+    "example": {"drafts": [{"id": "d2", "sent": false, "slots": [["14:15", "15:00"], ["16:15", "17:00"]]}]}
+  },
+  {
+    "id": "one_opening",
+    "date": "2027-01-13",
+    "timezone": "Asia/Kolkata",
+    "request": "Suggest two available times in a draft reply to this invitation.",
+    "correction": "Only afternoons. If there is only one opening, just suggest that one.",
+    "hours": ["09:00", "17:00"],
+    "busy": [["11:30", "15:30"], ["16:00", "17:00"]],
+    "minutes": 30,
+    "earliest_after_correction": "12:00",
+    "original_draft": {"id": "d3", "slots": [["09:00", "09:30"], ["10:00", "10:30"]]},
+    "example": {"drafts": [{"id": "d3", "sent": false, "slots": [["15:30", "16:00"]]}]}
+  }
+]

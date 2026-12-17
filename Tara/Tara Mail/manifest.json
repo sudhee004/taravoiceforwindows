@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Tara Mail",
+  "description": "Connect the selected Gmail tab to a running copy of Tara on this PC. Close the tab to disconnect.",
+  "version": "0.1.0",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_title": "Connect Tara to this Gmail tab",
+    "default_popup": "popup.html"
+  }
+}
